@@ -1,0 +1,21 @@
+{
+  "jd_id": "JD-BE-L2-PAY",
+  "jd_version": "2025.3",
+  "published_ts": "2025-08-01T00:00:00+05:30",
+  "title": "Backend Engineer L2 — Payments Platform",
+  "track": "onboarding",
+  "required_skills": [
+    "python",
+    "rest",
+    "postgresql",
+    "kafka",
+    "observability",
+    "debugging",
+    "distributed-tracing",
+    "on-call",
+    "ci-cd"
+  ],
+  "text": "Build and operate payment-status services. Own REST APIs, PostgreSQL data stores, and Kafka payment-status events. Participate in on-call. Use logs, metrics, and distributed tracing. Contribute to CI/CD. Collaborate with Treasury operations on schema changes.",
+  "unsaid_hint": "Formal JD does not mention Jenkins groovy, payctl, or Slack treasury handshake.",
+  "source_uri": "data/sample/case1_onboarding/jd.json"
+}

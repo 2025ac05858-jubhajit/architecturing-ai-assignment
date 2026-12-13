@@ -1,0 +1,19 @@
+{
+  "employee_id": "EMP-1001",
+  "as_of_ts": "2025-12-08T18:30:00+05:30",
+  "weekly_available_hours": 6.0,
+  "shift_pattern": "weekday_standard",
+  "timezone": "Asia/Kolkata",
+  "events": [
+    {
+      "event_id": "EVT-1001-ONB",
+      "type": "onboarding_window",
+      "start": "2025-12-08",
+      "end": "2026-01-30",
+      "hours_impact": 0,
+      "note": "Protected learning block of 6h/week unless a production incident occurs."
+    }
+  ],
+  "leave": [],
+  "source_uri": "data/sample/case1_onboarding/schedule.json"
+}

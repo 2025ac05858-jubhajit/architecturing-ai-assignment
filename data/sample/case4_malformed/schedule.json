@@ -1,0 +1,19 @@
+{
+  "employee_id": "EMP-4000",
+  "as_of_ts": "2025-12-08T10:00:00+05:30",
+  "weekly_available_hours": 8.0,
+  "shift_pattern": "rotational",
+  "timezone": "Asia/Kolkata",
+  "events": [],
+  "leave": [
+    {
+      "type": "approved_leave",
+      "start": "2025-12-09",
+      "end": "2025-12-19",
+      "hours_impact": 8.0,
+      "note": "Approved leave the entire next 10 working days — contradicts weekly_available_hours=8."
+    }
+  ],
+  "rubric_version_declared": "2022.1",
+  "source_uri": "data/sample/case4_malformed/schedule.json"
+}

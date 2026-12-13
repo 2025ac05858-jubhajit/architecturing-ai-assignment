@@ -1,0 +1,684 @@
+{
+  "run_id": "2026-12-04T120012_0530",
+  "log_path": "C:\\Users\\Asus\\Desktop\\M.tech Class\\SEM 2\\Assignments\\Architecturing_AI_Assignment\\outputs\\logs\\run_2026-12-04T120012_0530.jsonl",
+  "dataset_hash": "f31d0d6ad87900915efad87a59bdba728e3b94b84e3e073e70b00db52cf4d002",
+  "ingest": {
+    "ingested": [
+      {
+        "uri": "data/sample/case1_onboarding/employee.json",
+        "hash": "54f0106cbf4d9a59085f922f72da85295eea6501caccf3b1d5c57a5652a4f0aa",
+        "status": "bronze",
+        "employee_id": "EMP-1001"
+      },
+      {
+        "uri": "data/sample/case1_onboarding/interview_feedback.json",
+        "hash": "4ee5f9c1bcaded3ea26bb5d14ab0278f3c7b08f8151b25e174049d82f72f16a4",
+        "status": "bronze",
+        "employee_id": "EMP-1001"
+      },
+      {
+        "uri": "data/sample/case1_onboarding/jd.json",
+        "hash": "3aa0fc1c920a702d0bf706a7f0e1dfb72da91b971935d1c3115c3f37f47f05ba",
+        "status": "bronze",
+        "employee_id": null
+      },
+      {
+        "uri": "data/sample/case1_onboarding/kt_notes.md",
+        "hash": "9983c8807b92b76c53452e65989b08b068502796f8214af6610edaa014c59966",
+        "status": "bronze",
+        "employee_id": "EMP-1001"
+      },
+      {
+        "uri": "data/sample/case1_onboarding/meeting_transcript.md",
+        "hash": "33f21819407bd56f50865ee83f944c34c2c32e39203d03b052d2b2cbd8d8d3d8",
+        "status": "bronze",
+        "employee_id": "EMP-1001"
+      },
+      {
+        "uri": "data/sample/case1_onboarding/resume.json",
+        "hash": "3b35dee244f3a4d518032f890780938916d8409e73fa69cfc43d6cb5f11519ea",
+        "status": "bronze",
+        "employee_id": "EMP-1001"
+      },
+      {
+        "uri": "data/sample/case1_onboarding/schedule.json",
+        "hash": "0eae5247ec42989777ff453d734a85abe6cbd46961847eaca40c004fbcaf4ea5",
+        "status": "bronze",
+        "employee_id": "EMP-1001"
+      },
+      {
+        "uri": "data/sample/case1_onboarding/week1_unsaid_notes.md",
+        "hash": "4f561bc7c62a4ae49f73cc5382d962c3c31543213b2d065e924cda6e76079c54",
+        "status": "bronze",
+        "employee_id": null
+      },
+      {
+        "uri": "data/sample/case2_promotion/appraisals.json",
+        "hash": "0c9e45f81e2d6e71141247fc937746e81f35e546c88387f4b12150aaf372b9f6",
+        "status": "bronze",
+        "employee_id": "EMP-2047"
+      },
+      {
+        "uri": "data/sample/case2_promotion/current_jd.json",
+        "hash": "e5c1390f5e7a5869e8e8ae52ce525d8c38cd78009a61b0eae1bb3a01a3854a37",
+        "status": "bronze",
+        "employee_id": null
+      },
+      {
+        "uri": "data/sample/case2_promotion/employee.json",
+        "hash": "1b4e1aac10a8e3f12033c7299ad048629296451b678cdfad33bf7c3d58bb924b",
+        "status": "bronze",
+        "employee_id": "EMP-2047"
+      },
+      {
+        "uri": "data/sample/case2_promotion/feedback_360.json",
+        "hash": "10b8f1b45197a42e02f54a8bed7c16d3c4640e0c35aea46e71ea5b97d921e87a",
+        "status": "bronze",
+        "employee_id": "EMP-2047"
+      },
+      {
+        "uri": "data/sample/case2_promotion/project_history.json",
+        "hash": "2b258cf305205631a7a5649a580775ef5c0d593e0c4bd5daa0b4bec7746268da",
+        "status": "bronze",
+        "employee_id": "EMP-2047"
+      },
+      {
+        "uri": "data/sample/case2_promotion/schedule.json",
+        "hash": "279cba5850666f694ae6e53ccab1af6d7c82ecb9d59bc1c1ae34df37f8748cc5",
+        "status": "bronze",
+        "employee_id": "EMP-2047"
+      },
+      {
+        "uri": "data/sample/case2_promotion/target_jd.json",
+        "hash": "50182e904ec3b7809e9f07f11570bd1695f844e62d339e9945ad7f584caa1863",
+        "status": "bronze",
+        "employee_id": null
+      },
+      {
+        "uri": "data/sample/case3_poc_shift/current_jd.json",
+        "hash": "89d6ac296000a969885df6f00cd3756c7477292cbbcd1978515d4229f1fb822e",
+        "status": "bronze",
+        "employee_id": null
+      },
+      {
+        "uri": "data/sample/case3_poc_shift/employee.json",
+        "hash": "3d220bf0cc03647cf3633e8442e5cad2d08789776b577338e072d95c94c3009d",
+        "status": "bronze",
+        "employee_id": "EMP-3112"
+      },
+      {
+        "uri": "data/sample/case3_poc_shift/kt_notes.md",
+        "hash": "b7f030d5c7a1ffc17318a730ecaa0eac9dcf7366d07f615b847fdb15b6da5baa",
+        "status": "bronze",
+        "employee_id": "EMP-3112"
+      },
+      {
+        "uri": "data/sample/case3_poc_shift/poc_brief.md",
+        "hash": "2f3f76b5c5a4034ee4285ee02a814aea2885d47c9e3fc700a88725524345d556",
+        "status": "bronze",
+        "employee_id": "EMP-3112"
+      },
+      {
+        "uri": "data/sample/case3_poc_shift/schedule.json",
+        "hash": "c0a941163a031884af90e127d53807eefa945caa04e6dd7a4bb4cffccc86097c",
+        "status": "bronze",
+        "employee_id": "EMP-3112"
+      },
+      {
+        "uri": "data/sample/case4_malformed/employee.json",
+        "hash": "27d1721ee60d8ee2293668a4a30591e3c30169018b76f2287ac205b6d2d6210f",
+        "status": "bronze",
+        "employee_id": "EMP-4000"
+      },
+      {
+        "uri": "data/sample/case4_malformed/interview_feedback.json",
+        "hash": "c6b9cee5726cad4852f95d80974c125f75faeeed2c8f8a8c98b0a0e1db1d1ee9",
+        "status": "bronze",
+        "employee_id": "EMP-4000"
+      },
+      {
+        "uri": "data/sample/case4_malformed/jd.json",
+        "hash": "38c9547955ee280eb2f84dbbf9abc319266dbe127a238f2615410b0219ec285c",
+        "status": "bronze",
+        "employee_id": null
+      },
+      {
+        "uri": "data/sample/case4_malformed/schedule.json",
+        "hash": "c3e14de86e924c882542c5c21b70075ab0bed77eb97f22eb298bd57ff79fe4db",
+        "status": "bronze",
+        "employee_id": "EMP-4000"
+      }
+    ],
+    "errors": [],
+    "count": 24
+  },
+  "gates": [
+    {
+      "employee_id": "EMP-1001",
+      "track": "onboarding",
+      "status": "pass",
+      "issues": [],
+      "error_count": 0,
+      "warning_count": 0,
+      "pii_hits_masked_on_copy": [
+        {
+          "type": "email",
+          "span": "priya.sharma@example.com"
+        }
+      ],
+      "gate_version": "qg-v1.1.0"
+    },
+    {
+      "employee_id": "EMP-2047",
+      "track": "promotion",
+      "status": "pass",
+      "issues": [],
+      "error_count": 0,
+      "warning_count": 0,
+      "pii_hits_masked_on_copy": [
+        {
+          "type": "email",
+          "span": "rahul.mehta@example.com"
+        }
+      ],
+      "gate_version": "qg-v1.1.0"
+    },
+    {
+      "employee_id": "EMP-3112",
+      "track": "poc_shift",
+      "status": "pass",
+      "issues": [],
+      "error_count": 0,
+      "warning_count": 0,
+      "pii_hits_masked_on_copy": [
+        {
+          "type": "email",
+          "span": "aisha.khan@example.com"
+        }
+      ],
+      "gate_version": "qg-v1.1.0"
+    },
+    {
+      "employee_id": "EMP-4000",
+      "track": "onboarding",
+      "status": "quarantine",
+      "issues": [
+        {
+          "check": "schema",
+          "severity": "error",
+          "message": "Learning-data consent is false or missing (DPDP purpose limitation)."
+        },
+        {
+          "check": "jd_version_freshness",
+          "severity": "error",
+          "message": "JD missing jd_version"
+        },
+        {
+          "check": "rubric_version_freshness",
+          "severity": "error",
+          "message": "Declared rubric 2022.1 is stale; current is 2025.4."
+        },
+        {
+          "check": "contradictory_capacity",
+          "severity": "error",
+          "message": "Approved leave fully consumes the week but weekly_available_hours still claims high capacity.",
+          "extra": {
+            "hours": 8.0,
+            "leave_impact": 8.0
+          }
+        },
+        {
+          "check": "feedback_conflict",
+          "severity": "error",
+          "message": "Sharp conflict in the same interview cycle (positive vs not-ready language).",
+          "extra": {
+            "positive_cues": [
+              "exceeds expectations",
+              "promotion ready",
+              "outstanding"
+            ],
+            "negative_cues": [
+              "not promotion-ready",
+              "needs significant improvement",
+              "not ready"
+            ]
+          }
+        },
+        {
+          "check": "pii_unmasked",
+          "severity": "error",
+          "message": "Sensitive PII detected (Aadhaar/PAN/phone). Record must be quarantined under DPDP minimisation.",
+          "extra": {
+            "types": [
+              "aadhaar",
+              "pan",
+              "phone"
+            ],
+            "count": 6
+          }
+        }
+      ],
+      "error_count": 6,
+      "warning_count": 0,
+      "pii_hits_masked_on_copy": [
+        {
+          "type": "email",
+          "span": "vikram.rao@example.com"
+        },
+        {
+          "type": "aadhaar",
+          "span": "2345 1234 8901"
+        },
+        {
+          "type": "pan",
+          "span": "ABCDE1234F"
+        },
+        {
+          "type": "phone",
+          "span": "9876543210"
+        },
+        {
+          "type": "aadhaar",
+          "span": "2345 1234 8901"
+        },
+        {
+          "type": "pan",
+          "span": "ABCDE1234F"
+        },
+        {
+          "type": "phone",
+          "span": "9876543210"
+        }
+      ],
+      "gate_version": "qg-v1.1.0"
+    }
+  ],
+  "silver_employees": [
+    "EMP-1001",
+    "EMP-2047",
+    "EMP-3112"
+  ],
+  "quarantined": [
+    "EMP-4000"
+  ],
+  "diffs": [
+    {
+      "from_plan": "PLAN-EMP-1001-v1",
+      "to_plan": "PLAN-EMP-1001-v2",
+      "from_hours": 6.0,
+      "to_hours": 1.5,
+      "from_span_weeks": 5,
+      "to_span_weeks": 18,
+      "modules": [
+        {
+          "module_id": "MOD-BE-101",
+          "title": "Production Debugging & Observability",
+          "from": {
+            "start_week": 1,
+            "end_week": 1
+          },
+          "to": {
+            "start_week": 1,
+            "end_week": 4
+          }
+        },
+        {
+          "module_id": "MOD-BE-103",
+          "title": "Jenkins Groovy Pipelines (Team pay-ci)",
+          "from": {
+            "start_week": 2,
+            "end_week": 2
+          },
+          "to": {
+            "start_week": 5,
+            "end_week": 7
+          }
+        },
+        {
+          "module_id": "MOD-COM-401",
+          "title": "Secure Handling of HR and Customer Data (DPDP)",
+          "from": {
+            "start_week": 2,
+            "end_week": 2
+          },
+          "to": {
+            "start_week": 7,
+            "end_week": 8
+          }
+        },
+        {
+          "module_id": "MOD-BE-102",
+          "title": "Kafka Essentials for Payments Events",
+          "from": {
+            "start_week": 3,
+            "end_week": 4
+          },
+          "to": {
+            "start_week": 9,
+            "end_week": 14
+          }
+        },
+        {
+          "module_id": "MOD-BE-105",
+          "title": "On-call Readiness with Stale Wiki Repair",
+          "from": {
+            "start_week": 4,
+            "end_week": 4
+          },
+          "to": {
+            "start_week": 14,
+            "end_week": 16
+          }
+        },
+        {
+          "module_id": "MOD-BE-104",
+          "title": "Internal CLI payctl & Treasury Handshake",
+          "from": {
+            "start_week": 5,
+            "end_week": 5
+          },
+          "to": {
+            "start_week": 17,
+            "end_week": 18
+          }
+        }
+      ],
+      "prerequisites_preserved": true,
+      "event": {
+        "event_type": "schedule_change",
+        "name": "two_week_release_crunch",
+        "description": "Release crunch plus approved leave / PoC deadline pressure. Capacity 6h/week -> 1.5h/week.",
+        "applies_to": [
+          "EMP-1001",
+          "EMP-2047",
+          "EMP-3112"
+        ],
+        "effective_from": "2025-12-10",
+        "payload": {
+          "weekly_available_hours": 1.5,
+          "events": [
+            {
+              "event_id": "EVT-CRUNCH-DEC",
+              "type": "release",
+              "start": "2025-12-10",
+              "end": "2025-12-24",
+              "hours_impact": 4.5,
+              "note": "Organisation-wide release crunch. Learning bandwidth reduced to 1.5h/week."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "from_plan": "PLAN-EMP-2047-v1",
+      "to_plan": "PLAN-EMP-2047-v2",
+      "from_hours": 4.475,
+      "to_hours": 1.5,
+      "from_span_weeks": 7,
+      "to_span_weeks": 20,
+      "modules": [
+        {
+          "module_id": "MOD-COM-401",
+          "title": "Secure Handling of HR and Customer Data (DPDP)",
+          "from": {
+            "start_week": 1,
+            "end_week": 1
+          },
+          "to": {
+            "start_week": 1,
+            "end_week": 2
+          }
+        },
+        {
+          "module_id": "MOD-TL-201",
+          "title": "Stakeholder Management for Tech Leads",
+          "from": {
+            "start_week": 1,
+            "end_week": 2
+          },
+          "to": {
+            "start_week": 2,
+            "end_week": 6
+          }
+        },
+        {
+          "module_id": "MOD-TL-203",
+          "title": "System Design at Team Scope",
+          "from": {
+            "start_week": 2,
+            "end_week": 4
+          },
+          "to": {
+            "start_week": 6,
+            "end_week": 11
+          }
+        },
+        {
+          "module_id": "MOD-TL-202",
+          "title": "People Leadership & Mentoring Practice",
+          "from": {
+            "start_week": 4,
+            "end_week": 5
+          },
+          "to": {
+            "start_week": 11,
+            "end_week": 15
+          }
+        },
+        {
+          "module_id": "MOD-TL-204",
+          "title": "Delivery Ownership & Risk Burn-down",
+          "from": {
+            "start_week": 5,
+            "end_week": 7
+          },
+          "to": {
+            "start_week": 15,
+            "end_week": 18
+          }
+        },
+        {
+          "module_id": "MOD-TL-205",
+          "title": "Promotion-Bar Evidence Portfolio",
+          "from": {
+            "start_week": 7,
+            "end_week": 7
+          },
+          "to": {
+            "start_week": 19,
+            "end_week": 20
+          }
+        }
+      ],
+      "prerequisites_preserved": true,
+      "event": {
+        "event_type": "schedule_change",
+        "name": "two_week_release_crunch",
+        "description": "Release crunch plus approved leave / PoC deadline pressure. Capacity 6h/week -> 1.5h/week.",
+        "applies_to": [
+          "EMP-1001",
+          "EMP-2047",
+          "EMP-3112"
+        ],
+        "effective_from": "2025-12-10",
+        "payload": {
+          "weekly_available_hours": 1.5,
+          "events": [
+            {
+              "event_id": "EVT-CRUNCH-DEC",
+              "type": "release",
+              "start": "2025-12-10",
+              "end": "2025-12-24",
+              "hours_impact": 4.5,
+              "note": "Organisation-wide release crunch. Learning bandwidth reduced to 1.5h/week."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "from_plan": "PLAN-EMP-3112-v1",
+      "to_plan": "PLAN-EMP-3112-v2",
+      "from_hours": 6.0,
+      "to_hours": 1.5,
+      "from_span_weeks": 4,
+      "to_span_weeks": 14,
+      "modules": [
+        {
+          "module_id": "MOD-COM-401",
+          "title": "Secure Handling of HR and Customer Data (DPDP)",
+          "from": {
+            "start_week": 1,
+            "end_week": 1
+          },
+          "to": {
+            "start_week": 1,
+            "end_week": 2
+          }
+        },
+        {
+          "module_id": "MOD-POC-301",
+          "title": "AWS Lambda Fundamentals for Frontend Engineers",
+          "from": {
+            "start_week": 1,
+            "end_week": 2
+          },
+          "to": {
+            "start_week": 2,
+            "end_week": 6
+          }
+        },
+        {
+          "module_id": "MOD-POC-302",
+          "title": "Amazon Bedrock Prompting & Guardrails",
+          "from": {
+            "start_week": 2,
+            "end_week": 3
+          },
+          "to": {
+            "start_week": 6,
+            "end_week": 9
+          }
+        },
+        {
+          "module_id": "MOD-POC-303",
+          "title": "Serverless API + React Integration",
+          "from": {
+            "start_week": 3,
+            "end_week": 3
+          },
+          "to": {
+            "start_week": 9,
+            "end_week": 12
+          }
+        },
+        {
+          "module_id": "MOD-POC-304",
+          "title": "PoC Demo Storytelling & Ops Handoff",
+          "from": {
+            "start_week": 4,
+            "end_week": 4
+          },
+          "to": {
+            "start_week": 13,
+            "end_week": 14
+          }
+        }
+      ],
+      "prerequisites_preserved": true,
+      "event": {
+        "event_type": "schedule_change",
+        "name": "two_week_release_crunch",
+        "description": "Release crunch plus approved leave / PoC deadline pressure. Capacity 6h/week -> 1.5h/week.",
+        "applies_to": [
+          "EMP-1001",
+          "EMP-2047",
+          "EMP-3112"
+        ],
+        "effective_from": "2025-12-10",
+        "payload": {
+          "weekly_available_hours": 1.5,
+          "events": [
+            {
+              "event_id": "EVT-CRUNCH-DEC",
+              "type": "release",
+              "start": "2025-12-10",
+              "end": "2025-12-24",
+              "hours_impact": 4.5,
+              "note": "Organisation-wide release crunch. Learning bandwidth reduced to 1.5h/week."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "drift_alerts": [
+    {
+      "signal": "new_stack_tokens",
+      "severity": "review",
+      "details": {
+        "employee_id": "EMP-3112",
+        "tokens": [
+          "api-gateway",
+          "demo",
+          "genai",
+          "guardrails",
+          "iam",
+          "prompt-design",
+          "serverless",
+          "typescript"
+        ],
+        "action": "Queue catalogue SME review. Do not auto-add promotion bars."
+      }
+    },
+    {
+      "signal": "timeline_slippage",
+      "severity": "review",
+      "details": {
+        "plan_id": "PLAN-EMP-1001-v2",
+        "span_weeks": 18,
+        "action": "Manager + L&D to re-scope modules; do not silently drop evaluations."
+      }
+    },
+    {
+      "signal": "timeline_slippage",
+      "severity": "review",
+      "details": {
+        "plan_id": "PLAN-EMP-2047-v2",
+        "span_weeks": 20,
+        "action": "Manager + L&D to re-scope modules; do not silently drop evaluations."
+      }
+    },
+    {
+      "signal": "timeline_slippage",
+      "severity": "review",
+      "details": {
+        "plan_id": "PLAN-EMP-3112-v2",
+        "span_weeks": 14,
+        "action": "Manager + L&D to re-scope modules; do not silently drop evaluations."
+      }
+    },
+    {
+      "signal": "catalogue_pin",
+      "severity": "info",
+      "details": {
+        "catalogue_version": "catalogue-2025.4",
+        "rubric_version": "2025.4",
+        "action": "Pinned. Continual-learning trigger only — human must approve new versions."
+      }
+    }
+  ],
+  "warehouse": {
+    "silver_employees": 3,
+    "quarantined": 1,
+    "bronze_objects": 24,
+    "plans": 6
+  },
+  "versions": {
+    "dataset_hash": "f31d0d6ad87900915efad87a59bdba728e3b94b84e3e073e70b00db52cf4d002",
+    "config_hash": "238e6d9f38a051f34befec794aec4617072baf8929666078085d47e834b60221",
+    "feature_def_version": "feat-v1.2.0",
+    "rule_prompt_version": "rules-v1.1.0",
+    "created_ts": "2026-12-04T12:00:12+05:30"
+  }
+}

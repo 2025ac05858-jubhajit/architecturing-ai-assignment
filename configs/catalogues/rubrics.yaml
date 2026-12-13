@@ -1,0 +1,107 @@
+version: "2025.4"
+scale: [1, 2, 3, 4, 5]
+anchors:
+  1: Does not demonstrate the skill; unsafe to proceed unsupervised.
+  2: Partial demonstration; requires close guidance.
+  3: Meets the bar for the assigned scope with minor gaps.
+  4: Exceeds the bar; could coach a peer.
+  5: Sets the team standard (not required for pass).
+rubrics:
+  - id: RUB-DEBUG-01
+    title: Production debugging
+    criteria:
+      - "Finds the failing span or log signature"
+      - "States blast radius and customer impact"
+      - "Proposes a reversible fix"
+  - id: RUB-KAFKA-01
+    title: Kafka payments events
+    criteria:
+      - "Correct topic contract"
+      - "Handles retry/idempotency"
+      - "Explains consumer lag"
+  - id: RUB-CICD-01
+    title: Jenkins / pay-ci
+    criteria:
+      - "Pipeline runs on non-prod"
+      - "Follows team naming"
+      - "No secrets in SCM"
+  - id: RUB-OPS-01
+    title: payctl and treasury handshake
+    criteria:
+      - "Uses payctl dry-run"
+      - "Completes Slack treasury checklist"
+      - "Rollback named"
+  - id: RUB-ONCALL-01
+    title: On-call readiness
+    criteria:
+      - "Wiki page updated"
+      - "Escalation path correct"
+      - "Shadow dry-run completed"
+  - id: RUB-SQL-01
+    title: PostgreSQL
+    criteria:
+      - "Uses EXPLAIN ANALYZE"
+      - "Index rationale"
+      - "No table lock surprise"
+  - id: RUB-STAKE-01
+    title: Stakeholder management
+    criteria:
+      - "States trade-offs"
+      - "Pushes back with data"
+      - "Captures decisions"
+  - id: RUB-LEAD-01
+    title: Mentoring
+    criteria:
+      - "Specific behavioural feedback"
+      - "90-day plan"
+      - "Follow-up cadence"
+  - id: RUB-DESIGN-01
+    title: System design
+    criteria:
+      - "Clear ADRs"
+      - "Failure modes"
+      - "Capacity numbers"
+      - "Migration path"
+  - id: RUB-DELIV-01
+    title: Delivery ownership
+    criteria:
+      - "Risk register"
+      - "Owners and dates"
+      - "Burn-down visible"
+  - id: RUB-EVID-01
+    title: Evidence portfolio
+    criteria:
+      - "Maps to TL competencies"
+      - "Artefacts dated"
+      - "No committee recommendation implied"
+  - id: RUB-LAMBDA-01
+    title: Lambda
+    criteria:
+      - "Function deploys"
+      - "Least-privilege IAM"
+      - "Logs visible"
+  - id: RUB-BEDROCK-01
+    title: Bedrock
+    criteria:
+      - "Model invocation works"
+      - "Guardrail path demoed"
+      - "No secrets in prompts"
+  - id: RUB-INT-01
+    title: React integration
+    criteria:
+      - "Happy path UI"
+      - "Error state"
+      - "Demo script"
+  - id: RUB-DEMO-01
+    title: PoC demo
+    criteria:
+      - "10-min narrative"
+      - "Limits stated"
+      - "KT note"
+  - id: RUB-DPDP-01
+    title: DPDP awareness
+    criteria:
+      - "Purpose limitation"
+      - "PII examples"
+      - "Escalation path"
+      - "No over-collection"

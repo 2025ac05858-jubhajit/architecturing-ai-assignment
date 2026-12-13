@@ -1,0 +1,107 @@
+{
+  "from_plan": "PLAN-EMP-2047-v1",
+  "to_plan": "PLAN-EMP-2047-v2",
+  "from_hours": 4.475,
+  "to_hours": 1.5,
+  "from_span_weeks": 7,
+  "to_span_weeks": 20,
+  "modules": [
+    {
+      "module_id": "MOD-COM-401",
+      "title": "Secure Handling of HR and Customer Data (DPDP)",
+      "from": {
+        "start_week": 1,
+        "end_week": 1
+      },
+      "to": {
+        "start_week": 1,
+        "end_week": 2
+      }
+    },
+    {
+      "module_id": "MOD-TL-201",
+      "title": "Stakeholder Management for Tech Leads",
+      "from": {
+        "start_week": 1,
+        "end_week": 2
+      },
+      "to": {
+        "start_week": 2,
+        "end_week": 6
+      }
+    },
+    {
+      "module_id": "MOD-TL-203",
+      "title": "System Design at Team Scope",
+      "from": {
+        "start_week": 2,
+        "end_week": 4
+      },
+      "to": {
+        "start_week": 6,
+        "end_week": 11
+      }
+    },
+    {
+      "module_id": "MOD-TL-202",
+      "title": "People Leadership & Mentoring Practice",
+      "from": {
+        "start_week": 4,
+        "end_week": 5
+      },
+      "to": {
+        "start_week": 11,
+        "end_week": 15
+      }
+    },
+    {
+      "module_id": "MOD-TL-204",
+      "title": "Delivery Ownership & Risk Burn-down",
+      "from": {
+        "start_week": 5,
+        "end_week": 7
+      },
+      "to": {
+        "start_week": 15,
+        "end_week": 18
+      }
+    },
+    {
+      "module_id": "MOD-TL-205",
+      "title": "Promotion-Bar Evidence Portfolio",
+      "from": {
+        "start_week": 7,
+        "end_week": 7
+      },
+      "to": {
+        "start_week": 19,
+        "end_week": 20
+      }
+    }
+  ],
+  "prerequisites_preserved": true,
+  "event": {
+    "event_type": "schedule_change",
+    "name": "two_week_release_crunch",
+    "description": "Release crunch plus approved leave / PoC deadline pressure. Capacity 6h/week -> 1.5h/week.",
+    "applies_to": [
+      "EMP-1001",
+      "EMP-2047",
+      "EMP-3112"
+    ],
+    "effective_from": "2025-12-10",
+    "payload": {
+      "weekly_available_hours": 1.5,
+      "events": [
+        {
+          "event_id": "EVT-CRUNCH-DEC",
+          "type": "release",
+          "start": "2025-12-10",
+          "end": "2025-12-24",
+          "hours_impact": 4.5,
+          "note": "Organisation-wide release crunch. Learning bandwidth reduced to 1.5h/week."
+        }
+      ]
+    }
+  }
+}

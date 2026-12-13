@@ -1,0 +1,20 @@
+{
+  "employee_id": "EMP-3112",
+  "as_of_ts": "2025-12-04T11:00:00+05:30",
+  "weekly_available_hours": 6.0,
+  "shift_pattern": "weekday_standard",
+  "timezone": "Asia/Kolkata",
+  "events": [
+    {
+      "event_id": "EVT-3112-POC",
+      "type": "poc_demo",
+      "start": "2025-12-24",
+      "end": "2025-12-24",
+      "hours_impact": 0,
+      "note": "Innovation forum demo. Hard deadline."
+    }
+  ],
+  "leave": [],
+  "deadline": "2025-12-24",
+  "source_uri": "data/sample/case3_poc_shift/schedule.json"
+}

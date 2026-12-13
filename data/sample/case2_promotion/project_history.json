@@ -1,0 +1,17 @@
+{
+  "employee_id": "EMP-2047",
+  "document_type": "project_delivery_history",
+  "event_ts": "2025-11-30T00:00:00+05:30",
+  "projects": [
+    {
+      "name": "Kafka payment-status v2",
+      "outcome_for_features": "delivered",
+      "note": "Delivery history is allowed. Promotion committee outcome is not."
+    },
+    {
+      "name": "Treasury recon API",
+      "outcome_for_features": "delivered"
+    }
+  ],
+  "source_uri": "data/sample/case2_promotion/project_history.json"
+}

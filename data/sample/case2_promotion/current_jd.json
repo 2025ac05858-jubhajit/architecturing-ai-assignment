@@ -1,0 +1,10 @@
+{
+  "jd_id": "JD-SE-PAY",
+  "jd_version": "2025.1",
+  "published_ts": "2025-01-15T00:00:00+05:30",
+  "title": "Senior Engineer — Payments Platform",
+  "track": "promotion",
+  "required_skills": ["python", "kafka", "postgresql", "observability", "system-design", "delivery-ownership"],
+  "text": "Own services end-to-end. Mentor juniors informally. Design features at service scope. Participate in on-call and drive RCAs.",
+  "source_uri": "data/sample/case2_promotion/current_jd.json"
+}

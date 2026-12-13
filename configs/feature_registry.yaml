@@ -1,0 +1,141 @@
+version: "feat-v1.2.0"
+point_in_time_field: as_of_ts
+offline_online_function: src.features.engine.compute_features
+leakage_excluded_fields:
+  - post_training_score
+  - promotion_outcome
+  - poc_success
+  - probation_result
+  - final_rating_after_cycle
+  - committee_decision
+fairness_notes: >
+  Approved leave and rotational shifts reduce weekly_available_learning_hours
+  and leave_adjusted_capacity only. They must never reduce fitment, motivation,
+  or promotion_readiness_gap proxies.
+
+features:
+  - name: resume_jd_jaccard
+    group: fitment
+    dtype: float
+    sources: [resume.skills, jd.required_skills]
+    formula: "|skills_resume ∩ skills_jd| / |skills_resume ∪ skills_jd|"
+    skew_safeguard: same_tokenizer_and_skill_normaliser_offline_and_online
+    leakage_safeguard: uses_only_resume_and_jd_as_of_plan_request
+    fairness_safeguard: skill_overlap_independent_of_shift_pattern
+
+  - name: resume_jd_overlap_score
+    group: fitment
+    dtype: float
+    sources: [resume.text, jd.text]
+    formula: "cosine(tfidf(resume), tfidf(jd))"
+    skew_safeguard: shared_vectorizer_fitted_on_catalogue_not_per_request
+    leakage_safeguard: no_outcome_text
+    fairness_safeguard: none_required
+
+  - name: interview_strength_score
+    group: fitment
+    dtype: float
+    sources: [interview.positives]
+    formula: "min(1, n_positives * 0.2 + keyword_weight)"
+    skew_safeguard: shared_keyword_lexicon
+    leakage_safeguard: interview_ts <= as_of_ts
+    fairness_safeguard: not_used_for_promotion_auto_decision
+
+  - name: interview_gap_severity
+    group: fitment
+    dtype: float
+    sources: [interview.areas_of_improvement]
+    formula: "min(1, n_gaps * 0.25 + severity_lexicon)"
+    skew_safeguard: shared_keyword_lexicon
+    leakage_safeguard: interview_ts <= as_of_ts
+    fairness_safeguard: gaps_are_skill_not_demographic
+
+  - name: week1_unsaid_delta
+    group: fitment
+    dtype: float
+    sources: [week1_notes.skills, jd.required_skills]
+    formula: "|unsaid_skills - jd_skills| / max(1, |unsaid_skills ∪ jd_skills|)"
+    skew_safeguard: same_skill_extractor
+    leakage_safeguard: week1_notes_ts <= as_of_ts
+    fairness_safeguard: informal_work_counted_as_scope_not_as_deficit_of_character
+
+  - name: promotion_readiness_gap
+    group: fitment
+    dtype: float
+    sources: [competency_matrix, appraisals, feedback_360]
+    formula: "mean(max(0, target_level - observed_level) for competency in target_role)"
+    skew_safeguard: shared_level_map
+    leakage_safeguard: "excludes promotion_outcome and committee_decision; appraisals.cycle_end <= as_of_ts"
+    fairness_safeguard: leave_does_not_enter_this_score
+
+  - name: appraisal_strength_avg
+    group: fitment
+    dtype: float
+    sources: [appraisals.rating]
+    formula: "mean(rating_numeric where cycle_end <= as_of_ts)"
+    skew_safeguard: shared_rating_map
+    leakage_safeguard: no_future_cycle
+    fairness_safeguard: none_required
+
+  - name: stack_delta_count
+    group: fitment
+    dtype: int
+    sources: [current_stack, poc_brief.target_stack]
+    formula: "|target_stack - current_stack|"
+    skew_safeguard: shared_normaliser
+    leakage_safeguard: excludes poc_success
+    fairness_safeguard: temporary_assignment_not_treated_as_underperformance
+
+  - name: stack_ramp_urgency
+    group: fitment
+    dtype: float
+    sources: [poc_brief.deadline, as_of_ts, stack_delta_count]
+    formula: "clip(stack_delta_count / max(1, days_to_deadline) * 7, 0, 1)"
+    skew_safeguard: shared_calendar_math
+    leakage_safeguard: deadline_is_input_not_outcome
+    fairness_safeguard: urgency_from_delivery_window_only
+
+  - name: weekly_available_learning_hours
+    group: capacity
+    dtype: float
+    sources: [schedule.weekly_available_hours, leave, shifts]
+    formula: "max(0, base_hours - leave_hours - high_load_penalty)"
+    skew_safeguard: shared_capacity_fn
+    leakage_safeguard: events_ts <= as_of_ts_or_known_future_calendar_inputs
+    fairness_safeguard: "approved leave reduces hours, never fitment"
+
+  - name: upcoming_high_load_flag
+    group: capacity
+    dtype: int
+    sources: [schedule.events]
+    formula: "1 if any event in {release, audit, travel, poc_demo} in next 14 days else 0"
+    skew_safeguard: shared_event_taxonomy
+    leakage_safeguard: calendar_inputs_only
+    fairness_safeguard: high_load_is_context_not_penalty_on_person
+
+  - name: leave_adjusted_capacity
+    group: capacity
+    dtype: float
+    sources: [weekly_available_learning_hours]
+    formula: "weekly_available_learning_hours / 6.0  # 6h/week is L&D nominal"
+    skew_safeguard: shared_capacity_fn
+    leakage_safeguard: none
+    fairness_safeguard: scale_plan_duration_do_not_scale_gap_scores
+
+  - name: days_to_deadline
+    group: capacity
+    dtype: float
+    sources: [track_deadline, as_of_ts]
+    formula: "max(0, (deadline - as_of).days)"
+    skew_safeguard: shared_calendar_math
+    leakage_safeguard: deadline_is_declared_input
+    fairness_safeguard: none_required
+
+  - name: prerequisite_depth
+    group: capacity
+    dtype: int
+    sources: [catalogue.prerequisites, selected_modules]
+    formula: "longest_path(prereq_graph)"
+    skew_safeguard: shared_graph
+    leakage_safeguard: catalogue_version_pinned
+    fairness_safeguard: none_required

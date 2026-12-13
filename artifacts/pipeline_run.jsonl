@@ -1,0 +1,25 @@
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "ingest", "status": "started"}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "ingest", "status": "success", "count": 24, "errors": 0}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "quality_gates", "status": "started", "packets": 4}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "quality_gates", "status": "pass", "employee_id": "EMP-1001"}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "quality_gates", "status": "pass", "employee_id": "EMP-2047"}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "quality_gates", "status": "pass", "employee_id": "EMP-3112"}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "quality_gates", "status": "quarantine", "employee_id": "EMP-4000", "errors": 6}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "quality_gates", "status": "success", "passed": 3, "quarantined": 1}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "feature_store", "status": "started"}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "feature_store", "status": "success", "employee_id": "EMP-1001", "n_features": 14}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "feature_store", "status": "success", "employee_id": "EMP-2047", "n_features": 14}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "feature_store", "status": "success", "employee_id": "EMP-3112", "n_features": 14}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "feature_store", "status": "success", "employees": 3}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "plan_eval", "status": "started"}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "plan_eval", "status": "success", "employee_id": "EMP-1001", "plan_id": "PLAN-EMP-1001-v1", "weeks": 5}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "plan_eval", "status": "success", "employee_id": "EMP-2047", "plan_id": "PLAN-EMP-2047-v1", "weeks": 7}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "plan_eval", "status": "success", "employee_id": "EMP-3112", "plan_id": "PLAN-EMP-3112-v1", "weeks": 4}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "plan_eval", "status": "success", "plans": 3}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "schedule_listen", "status": "started"}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "schedule_listen", "status": "success", "employee_id": "EMP-1001", "from_weeks": 5, "to_weeks": 18}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "schedule_listen", "status": "success", "employee_id": "EMP-2047", "from_weeks": 7, "to_weeks": 20}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "schedule_listen", "status": "success", "employee_id": "EMP-3112", "from_weeks": 4, "to_weeks": 14}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "schedule_listen", "status": "success", "diffs": 3}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "drift", "status": "success", "alerts": 5}
+{"ts": "2026-12-04T12:00:13+05:30", "stage": "warehouse", "status": "success", "silver_employees": 3, "quarantined": 1, "bronze_objects": 24, "plans": 6}

@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.env
+outputs/
+*.duckdb
+.chroma/
+.cache/
+sentence-transformers/
+.streamlit/secrets.toml

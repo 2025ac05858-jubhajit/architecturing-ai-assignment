@@ -1,0 +1,58 @@
+{
+  "employee_id": "EMP-2047",
+  "track": "promotion",
+  "as_of_ts": "2025-12-01T09:00:00+05:30",
+  "feature_def_version": "feat-v1.2.0",
+  "features": {
+    "resume_jd_jaccard": 0.0,
+    "resume_jd_overlap_score": 0.0,
+    "interview_strength_score": 0.0,
+    "interview_gap_severity": 0.0,
+    "week1_unsaid_delta": 0.0,
+    "promotion_readiness_gap": 0.6778,
+    "appraisal_strength_avg": 3.5,
+    "stack_delta_count": 9.0,
+    "stack_ramp_urgency": 1.0,
+    "weekly_available_learning_hours": 4.475,
+    "upcoming_high_load_flag": 1.0,
+    "leave_adjusted_capacity": 0.7458,
+    "days_to_deadline": 90.0,
+    "prerequisite_depth": 3.0
+  },
+  "gap_skills": [
+    "architecture",
+    "capacity-planning",
+    "communication",
+    "competency-evidence",
+    "delivery-ownership",
+    "feedback",
+    "influence",
+    "mentoring",
+    "people-leadership",
+    "planning",
+    "risk",
+    "stakeholder-management",
+    "writing"
+  ],
+  "stack_delta": [
+    "architecture",
+    "capacity-planning",
+    "communication",
+    "influence",
+    "mentoring",
+    "people-leadership",
+    "planning",
+    "risk",
+    "stakeholder-management"
+  ],
+  "leakage_fields_stripped": [
+    "committee_decision",
+    "final_rating_after_cycle",
+    "poc_success",
+    "post_training_score",
+    "probation_result",
+    "promotion_outcome"
+  ],
+  "fairness_note": "Leave/shift adjusted capacity only; fitment scores unchanged.",
+  "skew_note": "Same compute_features() for batch and on-demand."
+}

@@ -1,0 +1,176 @@
+{
+  "employee_id": "EMP-3112",
+  "full_name": "Aisha Khan",
+  "track": "poc_shift",
+  "status": "draft_pending_human_review",
+  "disclaimer": "Human-in-the-loop: this output is a draft recommendation for L&D use only. It must not auto-approve promotions, fail probation, or be used as the sole basis for employment decisions.",
+  "weekly_available_hours": 6.0,
+  "total_hours": 21.0,
+  "span_weeks": 4,
+  "items": [
+    {
+      "module_id": "MOD-COM-401",
+      "title": "Secure Handling of HR and Customer Data (DPDP)",
+      "skills": [
+        "privacy",
+        "dpdp",
+        "data-handling"
+      ],
+      "duration_hours": 2.0,
+      "prerequisites": [],
+      "start_week": 1,
+      "end_week": 1,
+      "evaluation": {
+        "task": "Complete a short scenario quiz on purpose limitation and PII minimisation.",
+        "rubric_id": "RUB-DPDP-01",
+        "rubric_title": "DPDP awareness",
+        "criteria": [
+          "Purpose limitation",
+          "PII examples",
+          "Escalation path",
+          "No over-collection"
+        ],
+        "pass_threshold": 4,
+        "reviewer_role": "ld_partner",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-POC-301",
+      "title": "AWS Lambda Fundamentals for Frontend Engineers",
+      "skills": [
+        "aws-lambda",
+        "serverless",
+        "iam"
+      ],
+      "duration_hours": 6.0,
+      "prerequisites": [],
+      "start_week": 1,
+      "end_week": 2,
+      "evaluation": {
+        "task": "Deploy a hello-world Lambda with least-privilege IAM and show CloudWatch logs.",
+        "rubric_id": "RUB-LAMBDA-01",
+        "rubric_title": "Lambda",
+        "criteria": [
+          "Function deploys",
+          "Least-privilege IAM",
+          "Logs visible"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "sme_assessor",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-POC-302",
+      "title": "Amazon Bedrock Prompting & Guardrails",
+      "skills": [
+        "bedrock",
+        "genai",
+        "prompt-design",
+        "guardrails"
+      ],
+      "duration_hours": 5.0,
+      "prerequisites": [
+        "MOD-POC-301"
+      ],
+      "start_week": 2,
+      "end_week": 3,
+      "evaluation": {
+        "task": "Call Bedrock from Lambda with a retrieval stub and demonstrate a refusal/guardrail path.",
+        "rubric_id": "RUB-BEDROCK-01",
+        "rubric_title": "Bedrock",
+        "criteria": [
+          "Model invocation works",
+          "Guardrail path demoed",
+          "No secrets in prompts"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "sme_assessor",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-POC-303",
+      "title": "Serverless API + React Integration",
+      "skills": [
+        "api-gateway",
+        "react",
+        "typescript"
+      ],
+      "duration_hours": 5.0,
+      "prerequisites": [
+        "MOD-POC-301"
+      ],
+      "start_week": 3,
+      "end_week": 3,
+      "evaluation": {
+        "task": "Wire a React page to the PoC API with error states and a demo script for stakeholders.",
+        "rubric_id": "RUB-INT-01",
+        "rubric_title": "React integration",
+        "criteria": [
+          "Happy path UI",
+          "Error state",
+          "Demo script"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "manager",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-POC-304",
+      "title": "PoC Demo Storytelling & Ops Handoff",
+      "skills": [
+        "demo",
+        "documentation",
+        "kt"
+      ],
+      "duration_hours": 3.0,
+      "prerequisites": [
+        "MOD-POC-302",
+        "MOD-POC-303"
+      ],
+      "start_week": 4,
+      "end_week": 4,
+      "evaluation": {
+        "task": "Deliver a 10-min PoC demo plus a one-page KT note covering limits and next steps.",
+        "rubric_id": "RUB-DEMO-01",
+        "rubric_title": "PoC demo",
+        "criteria": [
+          "10-min narrative",
+          "Limits stated",
+          "KT note"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "manager",
+        "sign_off": "pending_human"
+      }
+    }
+  ],
+  "narrative": "Draft poc_shift learning plan for Aisha Khan (EMP-3112). Priority skill gaps: api-gateway, aws-lambda, bedrock, demo, genai, guardrails, iam, prompt-design, serverless. Nominal learning capacity is 6.0 hours/week. Ordered modules: Secure Handling of HR and Customer Data (DPDP) (week 1-1); AWS Lambda Fundamentals for Frontend Engineers (week 1-2); Amazon Bedrock Prompting & Guardrails (week 2-3); Serverless API + React Integration (week 3-3); PoC Demo Storytelling & Ops Handoff (week 4-4). Each module has a practical evaluation task, rubric threshold, and a human reviewer. This is a recommendation only.",
+  "narrative_backend": "template_offline",
+  "gap_skills": [
+    "api-gateway",
+    "aws-lambda",
+    "bedrock",
+    "demo",
+    "genai",
+    "guardrails",
+    "iam",
+    "prompt-design",
+    "serverless"
+  ],
+  "feature_def_version": "feat-v1.2.0",
+  "rule_prompt_version": "rules-v1.1.0",
+  "catalogue_version": "catalogue-2025.4",
+  "dataset_hash": "85d644d949de8eb122257a5e129714d7c39ccb81c4e6fd6605b4059051f50f4a",
+  "must_not_do": [
+    "auto_approve_promotion",
+    "auto_fail_probation",
+    "use_as_sole_employment_decision"
+  ],
+  "plan_id": "PLAN-EMP-3112-v1",
+  "version": 1,
+  "content_hash": "344e7775373e72aec4d5d2503018b53273391c8d4e0871cbd3bebb2d232ab132"
+}

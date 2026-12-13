@@ -1,0 +1,17 @@
+{
+  "employee_id": "EMP-1001",
+  "full_name": "Priya Sharma",
+  "email": "priya.sharma@example.com",
+  "business_unit": "Payments Platform",
+  "track": "onboarding",
+  "status": "pre_joining_week1",
+  "joining_date": "2025-12-01",
+  "as_of_ts": "2025-12-08T18:30:00+05:30",
+  "location": "Bengaluru",
+  "manager_id": "MGR-018",
+  "ld_partner_id": "LND-007",
+  "current_title": "Backend Engineer L2 (new hire)",
+  "current_stack": ["python", "django", "postgresql", "rest"],
+  "consent_learning_data": true,
+  "purpose": "onboarding_plan_draft"
+}

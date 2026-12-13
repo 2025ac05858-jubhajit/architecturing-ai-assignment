@@ -1,0 +1,27 @@
+{
+  "employee_id": "EMP-2047",
+  "document_type": "feedback_360",
+  "event_ts": "2025-11-20T00:00:00+05:30",
+  "items": [
+    {
+      "from_role": "peer",
+      "anonymised": true,
+      "text": "Rahul's code and design reviews are outstanding. He unblocks us daily.",
+      "competencies": {"system-design": 3, "observability": 3}
+    },
+    {
+      "from_role": "skip_level",
+      "anonymised": true,
+      "text": "Needs more stakeholder pushback with Product. Currently agrees too quickly, then the squad absorbs hidden scope.",
+      "competencies": {"stakeholder-management": 1, "influence": 1}
+    },
+    {
+      "from_role": "mentor",
+      "anonymised": true,
+      "text": "Ready for broader technical scope. Not yet consistently demonstrating people leadership or structured mentoring.",
+      "competencies": {"mentoring": 1, "people-leadership": 1, "system-design": 3}
+    }
+  ],
+  "committee_raw_holdout": "Promotion committee notes are NOT in this payload and must not be joined at feature time.",
+  "source_uri": "data/sample/case2_promotion/feedback_360.json"
+}

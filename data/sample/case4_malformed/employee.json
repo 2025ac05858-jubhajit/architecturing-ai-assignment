@@ -1,0 +1,20 @@
+{
+  "employee_id": "EMP-4000",
+  "full_name": "Vikram Rao",
+  "email": "vikram.rao@example.com",
+  "business_unit": "Core Banking",
+  "track": "onboarding",
+  "status": "pre_joining_week1",
+  "joining_date": "2025-12-01",
+  "as_of_ts": "2025-12-08T10:00:00+05:30",
+  "location": "Mumbai",
+  "manager_id": "MGR-099",
+  "current_title": "Backend Engineer L2 (new hire)",
+  "current_stack": ["java"],
+  "consent_learning_data": false,
+  "purpose": "onboarding_plan_draft",
+  "national_id_aadhaar": "2345 1234 8901",
+  "pan": "ABCDE1234F",
+  "phone": "+91 9876543210",
+  "notes": "Candidate Aadhaar 2345 1234 8901 and PAN ABCDE1234F were pasted into the HR intake form. Phone +91 9876543210."
+}

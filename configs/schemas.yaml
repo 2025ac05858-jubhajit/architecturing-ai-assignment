@@ -1,0 +1,10 @@
+version: "schema-v1.0.0"
+employee:
+  required: [employee_id, full_name, track, as_of_ts]
+  tracks: [onboarding, promotion, poc_shift]
+role_profile:
+  required: [jd_id, jd_version, title, required_skills]
+schedule:
+  required: [employee_id, weekly_available_hours, events]
+interview_feedback:
+  required: [employee_id, positives, areas_of_improvement, event_ts]

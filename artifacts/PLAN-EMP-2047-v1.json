@@ -1,0 +1,205 @@
+{
+  "employee_id": "EMP-2047",
+  "full_name": "Rahul Mehta",
+  "track": "promotion",
+  "status": "draft_pending_human_review",
+  "disclaimer": "Human-in-the-loop: this output is a draft recommendation for L&D use only. It must not auto-approve promotions, fail probation, or be used as the sole basis for employment decisions.",
+  "weekly_available_hours": 4.475,
+  "total_hours": 30.0,
+  "span_weeks": 7,
+  "items": [
+    {
+      "module_id": "MOD-COM-401",
+      "title": "Secure Handling of HR and Customer Data (DPDP)",
+      "skills": [
+        "privacy",
+        "dpdp",
+        "data-handling"
+      ],
+      "duration_hours": 2.0,
+      "prerequisites": [],
+      "start_week": 1,
+      "end_week": 1,
+      "evaluation": {
+        "task": "Complete a short scenario quiz on purpose limitation and PII minimisation.",
+        "rubric_id": "RUB-DPDP-01",
+        "rubric_title": "DPDP awareness",
+        "criteria": [
+          "Purpose limitation",
+          "PII examples",
+          "Escalation path",
+          "No over-collection"
+        ],
+        "pass_threshold": 4,
+        "reviewer_role": "ld_partner",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-TL-201",
+      "title": "Stakeholder Management for Tech Leads",
+      "skills": [
+        "stakeholder-management",
+        "communication",
+        "influence"
+      ],
+      "duration_hours": 6.0,
+      "prerequisites": [],
+      "start_week": 1,
+      "end_week": 2,
+      "evaluation": {
+        "task": "Facilitate a 30-min mock steering update with trade-offs; manager scores pushback quality.",
+        "rubric_id": "RUB-STAKE-01",
+        "rubric_title": "Stakeholder management",
+        "criteria": [
+          "States trade-offs",
+          "Pushes back with data",
+          "Captures decisions"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "manager",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-TL-203",
+      "title": "System Design at Team Scope",
+      "skills": [
+        "system-design",
+        "architecture",
+        "capacity-planning"
+      ],
+      "duration_hours": 8.0,
+      "prerequisites": [],
+      "start_week": 2,
+      "end_week": 4,
+      "evaluation": {
+        "task": "Design a multi-service change for a 10x traffic spike; present ADRs and failure modes.",
+        "rubric_id": "RUB-DESIGN-01",
+        "rubric_title": "System design",
+        "criteria": [
+          "Clear ADRs",
+          "Failure modes",
+          "Capacity numbers",
+          "Migration path"
+        ],
+        "pass_threshold": 4,
+        "reviewer_role": "sme_assessor",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-TL-202",
+      "title": "People Leadership & Mentoring Practice",
+      "skills": [
+        "mentoring",
+        "people-leadership",
+        "feedback"
+      ],
+      "duration_hours": 6.0,
+      "prerequisites": [
+        "MOD-TL-201"
+      ],
+      "start_week": 4,
+      "end_week": 5,
+      "evaluation": {
+        "task": "Deliver a structured growth conversation with a mentee (role-play) and capture a 90-day plan.",
+        "rubric_id": "RUB-LEAD-01",
+        "rubric_title": "Mentoring",
+        "criteria": [
+          "Specific behavioural feedback",
+          "90-day plan",
+          "Follow-up cadence"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "manager",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-TL-204",
+      "title": "Delivery Ownership & Risk Burn-down",
+      "skills": [
+        "delivery-ownership",
+        "risk",
+        "planning"
+      ],
+      "duration_hours": 5.0,
+      "prerequisites": [
+        "MOD-TL-201"
+      ],
+      "start_week": 5,
+      "end_week": 7,
+      "evaluation": {
+        "task": "Produce a two-sprint risk register and demo weekly burn-down to the reporting manager.",
+        "rubric_id": "RUB-DELIV-01",
+        "rubric_title": "Delivery ownership",
+        "criteria": [
+          "Risk register",
+          "Owners and dates",
+          "Burn-down visible"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "manager",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-TL-205",
+      "title": "Promotion-Bar Evidence Portfolio",
+      "skills": [
+        "competency-evidence",
+        "writing"
+      ],
+      "duration_hours": 3.0,
+      "prerequisites": [
+        "MOD-TL-202",
+        "MOD-TL-203"
+      ],
+      "start_week": 7,
+      "end_week": 7,
+      "evaluation": {
+        "task": "Compile evidence against the TL competency matrix. L&D reviews completeness only — no promotion decision.",
+        "rubric_id": "RUB-EVID-01",
+        "rubric_title": "Evidence portfolio",
+        "criteria": [
+          "Maps to TL competencies",
+          "Artefacts dated",
+          "No committee recommendation implied"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "ld_partner",
+        "sign_off": "pending_human"
+      }
+    }
+  ],
+  "narrative": "Draft promotion learning plan for Rahul Mehta (EMP-2047). Priority skill gaps: architecture, capacity-planning, communication, competency-evidence, delivery-ownership, feedback, influence, mentoring, people-leadership, planning, risk, stakeholder-management, writing. Nominal learning capacity is 4.475 hours/week. Ordered modules: Secure Handling of HR and Customer Data (DPDP) (week 1-1); Stakeholder Management for Tech Leads (week 1-2); System Design at Team Scope (week 2-4); People Leadership & Mentoring Practice (week 4-5); Delivery Ownership & Risk Burn-down (week 5-7); Promotion-Bar Evidence Portfolio (week 7-7). Each module has a practical evaluation task, rubric threshold, and a human reviewer. This is a recommendation only.",
+  "narrative_backend": "template_offline",
+  "gap_skills": [
+    "architecture",
+    "capacity-planning",
+    "communication",
+    "competency-evidence",
+    "delivery-ownership",
+    "feedback",
+    "influence",
+    "mentoring",
+    "people-leadership",
+    "planning",
+    "risk",
+    "stakeholder-management",
+    "writing"
+  ],
+  "feature_def_version": "feat-v1.2.0",
+  "rule_prompt_version": "rules-v1.1.0",
+  "catalogue_version": "catalogue-2025.4",
+  "dataset_hash": "31adc6376259a153a092c33833a8df0344cc63ff5bb0ee76b0e1a4e2a643b482",
+  "must_not_do": [
+    "auto_approve_promotion",
+    "auto_fail_probation",
+    "use_as_sole_employment_decision"
+  ],
+  "plan_id": "PLAN-EMP-2047-v1",
+  "version": 1,
+  "content_hash": "bd4733f786c6f60ca696f40c45c02853a8d2b3a611be39fc682c16d2d8b29560"
+}

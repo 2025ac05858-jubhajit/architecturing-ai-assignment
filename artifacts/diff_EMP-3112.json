@@ -1,0 +1,95 @@
+{
+  "from_plan": "PLAN-EMP-3112-v1",
+  "to_plan": "PLAN-EMP-3112-v2",
+  "from_hours": 6.0,
+  "to_hours": 1.5,
+  "from_span_weeks": 4,
+  "to_span_weeks": 14,
+  "modules": [
+    {
+      "module_id": "MOD-COM-401",
+      "title": "Secure Handling of HR and Customer Data (DPDP)",
+      "from": {
+        "start_week": 1,
+        "end_week": 1
+      },
+      "to": {
+        "start_week": 1,
+        "end_week": 2
+      }
+    },
+    {
+      "module_id": "MOD-POC-301",
+      "title": "AWS Lambda Fundamentals for Frontend Engineers",
+      "from": {
+        "start_week": 1,
+        "end_week": 2
+      },
+      "to": {
+        "start_week": 2,
+        "end_week": 6
+      }
+    },
+    {
+      "module_id": "MOD-POC-302",
+      "title": "Amazon Bedrock Prompting & Guardrails",
+      "from": {
+        "start_week": 2,
+        "end_week": 3
+      },
+      "to": {
+        "start_week": 6,
+        "end_week": 9
+      }
+    },
+    {
+      "module_id": "MOD-POC-303",
+      "title": "Serverless API + React Integration",
+      "from": {
+        "start_week": 3,
+        "end_week": 3
+      },
+      "to": {
+        "start_week": 9,
+        "end_week": 12
+      }
+    },
+    {
+      "module_id": "MOD-POC-304",
+      "title": "PoC Demo Storytelling & Ops Handoff",
+      "from": {
+        "start_week": 4,
+        "end_week": 4
+      },
+      "to": {
+        "start_week": 13,
+        "end_week": 14
+      }
+    }
+  ],
+  "prerequisites_preserved": true,
+  "event": {
+    "event_type": "schedule_change",
+    "name": "two_week_release_crunch",
+    "description": "Release crunch plus approved leave / PoC deadline pressure. Capacity 6h/week -> 1.5h/week.",
+    "applies_to": [
+      "EMP-1001",
+      "EMP-2047",
+      "EMP-3112"
+    ],
+    "effective_from": "2025-12-10",
+    "payload": {
+      "weekly_available_hours": 1.5,
+      "events": [
+        {
+          "event_id": "EVT-CRUNCH-DEC",
+          "type": "release",
+          "start": "2025-12-10",
+          "end": "2025-12-24",
+          "hours_impact": 4.5,
+          "note": "Organisation-wide release crunch. Learning bandwidth reduced to 1.5h/week."
+        }
+      ]
+    }
+  }
+}

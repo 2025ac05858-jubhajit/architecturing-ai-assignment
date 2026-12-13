@@ -1,0 +1,177 @@
+version: "catalogue-2025.4"
+modules:
+  - id: MOD-BE-101
+    title: Production Debugging & Observability
+    track: [onboarding, promotion]
+    skills: [observability, debugging, distributed-tracing, logs]
+    duration_hours: 6
+    prerequisites: []
+    evaluator_role: sme_assessor
+    eval_task: "Diagnose a seeded latency incident using logs, traces, and a runbook; submit a 1-page RCA."
+    rubric_id: RUB-DEBUG-01
+    pass_threshold: 3
+
+  - id: MOD-BE-102
+    title: Kafka Essentials for Payments Events
+    track: [onboarding]
+    skills: [kafka, event-driven, payments]
+    duration_hours: 8
+    prerequisites: [MOD-BE-101]
+    evaluator_role: sme_assessor
+    eval_task: "Produce and consume a payment-status topic with at-least-once semantics; demo consumer lag handling."
+    rubric_id: RUB-KAFKA-01
+    pass_threshold: 3
+
+  - id: MOD-BE-103
+    title: Jenkins Groovy Pipelines (Team pay-ci)
+    track: [onboarding]
+    skills: [jenkins, ci-cd, groovy]
+    duration_hours: 4
+    prerequisites: []
+    evaluator_role: manager
+    eval_task: "Add a non-prod pipeline stage to run unit tests and publish an artifact using the team's undocumented pay-ci pattern."
+    rubric_id: RUB-CICD-01
+    pass_threshold: 3
+
+  - id: MOD-BE-104
+    title: Internal CLI payctl & Treasury Handshake
+    track: [onboarding]
+    skills: [payctl, treasury-ops, schema-change-protocol]
+    duration_hours: 3
+    prerequisites: [MOD-BE-103]
+    evaluator_role: manager
+    eval_task: "Walk through a dry-run schema change using payctl and the Slack treasury checklist; manager signs off."
+    rubric_id: RUB-OPS-01
+    pass_threshold: 3
+
+  - id: MOD-BE-105
+    title: On-call Readiness with Stale Wiki Repair
+    track: [onboarding]
+    skills: [on-call, runbooks, incident-response]
+    duration_hours: 4
+    prerequisites: [MOD-BE-101]
+    evaluator_role: sme_assessor
+    eval_task: "Update one stale on-call wiki page and complete a shadow on-call dry run."
+    rubric_id: RUB-ONCALL-01
+    pass_threshold: 3
+
+  - id: MOD-BE-106
+    title: PostgreSQL for Payments Workloads
+    track: [onboarding, promotion]
+    skills: [postgresql, sql, indexing]
+    duration_hours: 5
+    prerequisites: []
+    evaluator_role: sme_assessor
+    eval_task: "Explain and demo an index choice for a slow payments query using EXPLAIN ANALYZE."
+    rubric_id: RUB-SQL-01
+    pass_threshold: 3
+
+  - id: MOD-TL-201
+    title: Stakeholder Management for Tech Leads
+    track: [promotion]
+    skills: [stakeholder-management, communication, influence]
+    duration_hours: 6
+    prerequisites: []
+    evaluator_role: manager
+    eval_task: "Facilitate a 30-min mock steering update with trade-offs; manager scores pushback quality."
+    rubric_id: RUB-STAKE-01
+    pass_threshold: 3
+
+  - id: MOD-TL-202
+    title: People Leadership & Mentoring Practice
+    track: [promotion]
+    skills: [mentoring, people-leadership, feedback]
+    duration_hours: 6
+    prerequisites: [MOD-TL-201]
+    evaluator_role: manager
+    eval_task: "Deliver a structured growth conversation with a mentee (role-play) and capture a 90-day plan."
+    rubric_id: RUB-LEAD-01
+    pass_threshold: 3
+
+  - id: MOD-TL-203
+    title: System Design at Team Scope
+    track: [promotion]
+    skills: [system-design, architecture, capacity-planning]
+    duration_hours: 8
+    prerequisites: []
+    evaluator_role: sme_assessor
+    eval_task: "Design a multi-service change for a 10x traffic spike; present ADRs and failure modes."
+    rubric_id: RUB-DESIGN-01
+    pass_threshold: 4
+
+  - id: MOD-TL-204
+    title: Delivery Ownership & Risk Burn-down
+    track: [promotion]
+    skills: [delivery-ownership, risk, planning]
+    duration_hours: 5
+    prerequisites: [MOD-TL-201]
+    evaluator_role: manager
+    eval_task: "Produce a two-sprint risk register and demo weekly burn-down to the reporting manager."
+    rubric_id: RUB-DELIV-01
+    pass_threshold: 3
+
+  - id: MOD-TL-205
+    title: Promotion-Bar Evidence Portfolio
+    track: [promotion]
+    skills: [competency-evidence, writing]
+    duration_hours: 3
+    prerequisites: [MOD-TL-202, MOD-TL-203]
+    evaluator_role: ld_partner
+    eval_task: "Compile evidence against the TL competency matrix. L&D reviews completeness only — no promotion decision."
+    rubric_id: RUB-EVID-01
+    pass_threshold: 3
+
+  - id: MOD-POC-301
+    title: AWS Lambda Fundamentals for Frontend Engineers
+    track: [poc_shift]
+    skills: [aws-lambda, serverless, iam]
+    duration_hours: 6
+    prerequisites: []
+    evaluator_role: sme_assessor
+    eval_task: "Deploy a hello-world Lambda with least-privilege IAM and show CloudWatch logs."
+    rubric_id: RUB-LAMBDA-01
+    pass_threshold: 3
+
+  - id: MOD-POC-302
+    title: Amazon Bedrock Prompting & Guardrails
+    track: [poc_shift]
+    skills: [bedrock, genai, prompt-design, guardrails]
+    duration_hours: 5
+    prerequisites: [MOD-POC-301]
+    evaluator_role: sme_assessor
+    eval_task: "Call Bedrock from Lambda with a retrieval stub and demonstrate a refusal/guardrail path."
+    rubric_id: RUB-BEDROCK-01
+    pass_threshold: 3
+
+  - id: MOD-POC-303
+    title: Serverless API + React Integration
+    track: [poc_shift]
+    skills: [api-gateway, react, typescript]
+    duration_hours: 5
+    prerequisites: [MOD-POC-301]
+    evaluator_role: manager
+    eval_task: "Wire a React page to the PoC API with error states and a demo script for stakeholders."
+    rubric_id: RUB-INT-01
+    pass_threshold: 3
+
+  - id: MOD-POC-304
+    title: PoC Demo Storytelling & Ops Handoff
+    track: [poc_shift]
+    skills: [demo, documentation, kt]
+    duration_hours: 3
+    prerequisites: [MOD-POC-302, MOD-POC-303]
+    evaluator_role: manager
+    eval_task: "Deliver a 10-min PoC demo plus a one-page KT note covering limits and next steps."
+    rubric_id: RUB-DEMO-01
+    pass_threshold: 3
+
+  - id: MOD-COM-401
+    title: Secure Handling of HR and Customer Data (DPDP)
+    track: [onboarding, promotion, poc_shift]
+    skills: [privacy, dpdp, data-handling]
+    duration_hours: 2
+    prerequisites: []
+    evaluator_role: ld_partner
+    eval_task: "Complete a short scenario quiz on purpose limitation and PII minimisation."
+    rubric_id: RUB-DPDP-01
+    pass_threshold: 4

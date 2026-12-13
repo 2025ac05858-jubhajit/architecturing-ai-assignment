@@ -1,0 +1,22 @@
+{
+  "employee_id": "EMP-3112",
+  "full_name": "Aisha Khan",
+  "email": "aisha.khan@example.com",
+  "business_unit": "Retail Experience",
+  "track": "poc_shift",
+  "status": "temporary_assignment",
+  "joining_date": "2022-03-01",
+  "as_of_ts": "2025-12-04T11:00:00+05:30",
+  "location": "Pune",
+  "manager_id": "MGR-221",
+  "poc_manager_id": "MGR-880",
+  "ld_partner_id": "LND-012",
+  "current_title": "Frontend Engineer",
+  "current_stack": ["react", "typescript", "css", "jest"],
+  "consent_learning_data": true,
+  "purpose": "poc_ramp_plan_draft",
+  "leakage_holdout": {
+    "poc_success": "UNKNOWN_AT_AS_OF",
+    "note": "PoC success/failure must never enter compute_features."
+  }
+}

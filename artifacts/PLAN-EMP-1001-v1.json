@@ -1,0 +1,206 @@
+{
+  "employee_id": "EMP-1001",
+  "full_name": "Priya Sharma",
+  "track": "onboarding",
+  "status": "draft_pending_human_review",
+  "disclaimer": "Human-in-the-loop: this output is a draft recommendation for L&D use only. It must not auto-approve promotions, fail probation, or be used as the sole basis for employment decisions.",
+  "weekly_available_hours": 6.0,
+  "total_hours": 27.0,
+  "span_weeks": 5,
+  "items": [
+    {
+      "module_id": "MOD-BE-101",
+      "title": "Production Debugging & Observability",
+      "skills": [
+        "observability",
+        "debugging",
+        "distributed-tracing",
+        "logs"
+      ],
+      "duration_hours": 6.0,
+      "prerequisites": [],
+      "start_week": 1,
+      "end_week": 1,
+      "evaluation": {
+        "task": "Diagnose a seeded latency incident using logs, traces, and a runbook; submit a 1-page RCA.",
+        "rubric_id": "RUB-DEBUG-01",
+        "rubric_title": "Production debugging",
+        "criteria": [
+          "Finds the failing span or log signature",
+          "States blast radius and customer impact",
+          "Proposes a reversible fix"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "sme_assessor",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-BE-103",
+      "title": "Jenkins Groovy Pipelines (Team pay-ci)",
+      "skills": [
+        "jenkins",
+        "ci-cd",
+        "groovy"
+      ],
+      "duration_hours": 4.0,
+      "prerequisites": [],
+      "start_week": 2,
+      "end_week": 2,
+      "evaluation": {
+        "task": "Add a non-prod pipeline stage to run unit tests and publish an artifact using the team's undocumented pay-ci pattern.",
+        "rubric_id": "RUB-CICD-01",
+        "rubric_title": "Jenkins / pay-ci",
+        "criteria": [
+          "Pipeline runs on non-prod",
+          "Follows team naming",
+          "No secrets in SCM"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "manager",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-COM-401",
+      "title": "Secure Handling of HR and Customer Data (DPDP)",
+      "skills": [
+        "privacy",
+        "dpdp",
+        "data-handling"
+      ],
+      "duration_hours": 2.0,
+      "prerequisites": [],
+      "start_week": 2,
+      "end_week": 2,
+      "evaluation": {
+        "task": "Complete a short scenario quiz on purpose limitation and PII minimisation.",
+        "rubric_id": "RUB-DPDP-01",
+        "rubric_title": "DPDP awareness",
+        "criteria": [
+          "Purpose limitation",
+          "PII examples",
+          "Escalation path",
+          "No over-collection"
+        ],
+        "pass_threshold": 4,
+        "reviewer_role": "ld_partner",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-BE-102",
+      "title": "Kafka Essentials for Payments Events",
+      "skills": [
+        "kafka",
+        "event-driven",
+        "payments"
+      ],
+      "duration_hours": 8.0,
+      "prerequisites": [
+        "MOD-BE-101"
+      ],
+      "start_week": 3,
+      "end_week": 4,
+      "evaluation": {
+        "task": "Produce and consume a payment-status topic with at-least-once semantics; demo consumer lag handling.",
+        "rubric_id": "RUB-KAFKA-01",
+        "rubric_title": "Kafka payments events",
+        "criteria": [
+          "Correct topic contract",
+          "Handles retry/idempotency",
+          "Explains consumer lag"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "sme_assessor",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-BE-105",
+      "title": "On-call Readiness with Stale Wiki Repair",
+      "skills": [
+        "on-call",
+        "runbooks",
+        "incident-response"
+      ],
+      "duration_hours": 4.0,
+      "prerequisites": [
+        "MOD-BE-101"
+      ],
+      "start_week": 4,
+      "end_week": 4,
+      "evaluation": {
+        "task": "Update one stale on-call wiki page and complete a shadow on-call dry run.",
+        "rubric_id": "RUB-ONCALL-01",
+        "rubric_title": "On-call readiness",
+        "criteria": [
+          "Wiki page updated",
+          "Escalation path correct",
+          "Shadow dry-run completed"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "sme_assessor",
+        "sign_off": "pending_human"
+      }
+    },
+    {
+      "module_id": "MOD-BE-104",
+      "title": "Internal CLI payctl & Treasury Handshake",
+      "skills": [
+        "payctl",
+        "treasury-ops",
+        "schema-change-protocol"
+      ],
+      "duration_hours": 3.0,
+      "prerequisites": [
+        "MOD-BE-103"
+      ],
+      "start_week": 5,
+      "end_week": 5,
+      "evaluation": {
+        "task": "Walk through a dry-run schema change using payctl and the Slack treasury checklist; manager signs off.",
+        "rubric_id": "RUB-OPS-01",
+        "rubric_title": "payctl and treasury handshake",
+        "criteria": [
+          "Uses payctl dry-run",
+          "Completes Slack treasury checklist",
+          "Rollback named"
+        ],
+        "pass_threshold": 3,
+        "reviewer_role": "manager",
+        "sign_off": "pending_human"
+      }
+    }
+  ],
+  "narrative": "Draft onboarding learning plan for Priya Sharma (EMP-1001). Priority skill gaps: ci-cd, debugging, distributed-tracing, groovy, jenkins, kafka, observability, on-call, payctl, payments, runbooks, schema-change-protocol, treasury-ops, typescript. Nominal learning capacity is 6.0 hours/week. Ordered modules: Production Debugging & Observability (week 1-1); Jenkins Groovy Pipelines (Team pay-ci) (week 2-2); Secure Handling of HR and Customer Data (DPDP) (week 2-2); Kafka Essentials for Payments Events (week 3-4); On-call Readiness with Stale Wiki Repair (week 4-4); Internal CLI payctl & Treasury Handshake (week 5-5). Each module has a practical evaluation task, rubric threshold, and a human reviewer. This is a recommendation only.",
+  "narrative_backend": "template_offline",
+  "gap_skills": [
+    "ci-cd",
+    "debugging",
+    "distributed-tracing",
+    "groovy",
+    "jenkins",
+    "kafka",
+    "observability",
+    "on-call",
+    "payctl",
+    "payments",
+    "runbooks",
+    "schema-change-protocol",
+    "treasury-ops",
+    "typescript"
+  ],
+  "feature_def_version": "feat-v1.2.0",
+  "rule_prompt_version": "rules-v1.1.0",
+  "catalogue_version": "catalogue-2025.4",
+  "dataset_hash": "60e38a796b3bdd8dfdc49affdec71883e2894b63539157317b5026a75579fde1",
+  "must_not_do": [
+    "auto_approve_promotion",
+    "auto_fail_probation",
+    "use_as_sole_employment_decision"
+  ],
+  "plan_id": "PLAN-EMP-1001-v1",
+  "version": 1,
+  "content_hash": "92ec7032214a92824e27e6094982eea25aa71b2137a2e300223e843fa72fd6bd"
+}

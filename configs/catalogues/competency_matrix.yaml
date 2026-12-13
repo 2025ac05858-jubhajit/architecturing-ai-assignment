@@ -1,0 +1,30 @@
+version: "cm-2025.2"
+levels:
+  1: developing
+  2: independent
+  3: leads others
+  4: sets direction
+roles:
+  senior_engineer:
+    stakeholder-management: 2
+    mentoring: 1
+    system-design: 2
+    delivery-ownership: 2
+    observability: 2
+    architecture: 2
+  tech_lead:
+    stakeholder-management: 3
+    mentoring: 3
+    system-design: 3
+    delivery-ownership: 3
+    observability: 3
+    architecture: 3
+    people-leadership: 3
+    influence: 3
+    communication: 3
+    capacity-planning: 3
+    risk: 3
+    planning: 3
+    feedback: 3
+    competency-evidence: 2
+    writing: 2

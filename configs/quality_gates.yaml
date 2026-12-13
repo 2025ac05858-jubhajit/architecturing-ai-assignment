@@ -1,0 +1,53 @@
+version: "qg-v1.1.0"
+severity:
+  schema: error
+  mandatory_fields: error
+  jd_version_freshness: error
+  rubric_version_freshness: warning
+  feedback_conflict: error
+  missing_schedule: error
+  pii_unmasked: error
+  contradictory_capacity: error
+
+mandatory_fields:
+  employee:
+    - employee_id
+    - full_name
+    - track
+    - as_of_ts
+  role_profile:
+    - jd_id
+    - jd_version
+    - title
+    - required_skills
+  schedule:
+    - employee_id
+    - weekly_available_hours
+    - events
+
+pii_patterns:
+  aadhaar: '\b[2-9][0-9]{3}\s?[0-9]{4}\s?[0-9]{4}\b'
+  pan: '\b[A-Z]{5}[0-9]{4}[A-Z]\b'
+  phone: '\b(?:\+91[\s-]?)?[6-9][0-9]{9}\b'
+  email: '\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b'
+
+freshness:
+  max_jd_age_days: 365
+  current_rubric_version: "2025.4"
+
+conflict:
+  positive_cues:
+    - exceeds expectations
+    - promotion ready
+    - strong leadership
+    - outstanding
+  negative_cues:
+    - not promotion-ready
+    - fails probation
+    - needs significant improvement
+    - not ready
+  same_cycle_conflict: true
+
+quarantine_policy: isolate_record_do_not_promote_to_silver
+fallback_policy: skip_plan_generation_emit_audit
+max_ingest_retries: 1

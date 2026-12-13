@@ -1,0 +1,9 @@
+{
+  "employee_id": "EMP-1001",
+  "document_type": "resume",
+  "event_ts": "2025-11-10T12:00:00+05:30",
+  "skills": ["python", "django", "flask", "postgresql", "sql", "rest", "dsa", "git"],
+  "text": "Priya Sharma, B.Tech Computer Science, NIT. Internships building Django REST APIs and Flask microservices. Strong DSA. PostgreSQL schema design for campus marketplace. No production Kafka or on-call experience. Comfortable with Git and unit tests.",
+  "years_experience": 0.8,
+  "source_uri": "data/sample/case1_onboarding/resume.json"
+}

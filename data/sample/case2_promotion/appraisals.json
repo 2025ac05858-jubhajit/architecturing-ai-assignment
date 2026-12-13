@@ -1,0 +1,24 @@
+{
+  "employee_id": "EMP-2047",
+  "document_type": "appraisals",
+  "event_ts": "2025-04-30T00:00:00+05:30",
+  "cycles": [
+    {
+      "cycle": "FY2024",
+      "cycle_end": "2024-03-31",
+      "rating": "exceeds",
+      "rating_numeric": 4,
+      "highlights": "Delivered Kafka migration with zero Sev-1. Strong system-design contributions.",
+      "improvements": "Delegate more; still the bottleneck on reviews."
+    },
+    {
+      "cycle": "FY2025",
+      "cycle_end": "2025-03-31",
+      "rating": "meets",
+      "rating_numeric": 3,
+      "highlights": "Reliable delivery owner for payments-status.",
+      "improvements": "Stakeholder pushback still soft; people-leadership evidence thin."
+    }
+  ],
+  "source_uri": "data/sample/case2_promotion/appraisals.json"
+}

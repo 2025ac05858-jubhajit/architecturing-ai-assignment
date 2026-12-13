@@ -1,0 +1,19 @@
+{
+  "employee_id": "EMP-2047",
+  "as_of_ts": "2025-12-01T09:00:00+05:30",
+  "weekly_available_hours": 5.0,
+  "shift_pattern": "weekday_standard",
+  "timezone": "Asia/Kolkata",
+  "events": [
+    {
+      "event_id": "EVT-2047-REL",
+      "type": "release",
+      "start": "2025-12-15",
+      "end": "2025-12-26",
+      "hours_impact": 3.5,
+      "note": "Year-end payments release crunch."
+    }
+  ],
+  "leave": [],
+  "source_uri": "data/sample/case2_promotion/schedule.json"
+}

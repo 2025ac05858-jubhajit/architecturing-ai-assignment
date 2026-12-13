@@ -1,0 +1,15 @@
+{
+  "employee_id": "EMP-1001",
+  "track": "onboarding",
+  "status": "pass",
+  "issues": [],
+  "error_count": 0,
+  "warning_count": 0,
+  "pii_hits_masked_on_copy": [
+    {
+      "type": "email",
+      "span": "priya.sharma@example.com"
+    }
+  ],
+  "gate_version": "qg-v1.1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "jd_id": "JD-TL-PAY",
+  "jd_version": "2025.2",
+  "published_ts": "2025-06-01T00:00:00+05:30",
+  "title": "Tech Lead — Payments Platform",
+  "track": "promotion",
+  "required_skills": [
+    "system-design",
+    "architecture",
+    "stakeholder-management",
+    "mentoring",
+    "people-leadership",
+    "delivery-ownership",
+    "influence",
+    "communication",
+    "capacity-planning",
+    "risk",
+    "planning"
+  ],
+  "text": "Lead a squad of 6-8. Set technical direction, manage stakeholders in Product and Treasury, grow people, own delivery risk, and represent the team in architecture reviews. Promotion bar includes demonstrated pushback and mentoring, not only code excellence.",
+  "source_uri": "data/sample/case2_promotion/target_jd.json"
+}

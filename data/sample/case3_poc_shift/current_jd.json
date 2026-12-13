@@ -1,0 +1,10 @@
+{
+  "jd_id": "JD-FE-RETAIL",
+  "jd_version": "2025.1",
+  "published_ts": "2025-02-01T00:00:00+05:30",
+  "title": "Frontend Engineer — Retail Experience",
+  "track": "poc_shift",
+  "required_skills": ["react", "typescript", "css", "jest", "accessibility"],
+  "text": "Build customer-facing React experiences. Own UI quality, accessibility, and frontend testing.",
+  "source_uri": "data/sample/case3_poc_shift/current_jd.json"
+}

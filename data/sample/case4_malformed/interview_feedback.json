@@ -1,0 +1,9 @@
+{
+  "employee_id": "EMP-4000",
+  "document_type": "interview_feedback",
+  "event_ts": "2025-11-01T10:00:00+05:30",
+  "positives": ["Exceeds expectations on coding. Promotion ready even as a new hire. Outstanding."],
+  "areas_of_improvement": ["Not promotion-ready. Needs significant improvement. Not ready for the role."],
+  "recommendation": "hire",
+  "source_uri": "data/sample/case4_malformed/interview_feedback.json"
+}

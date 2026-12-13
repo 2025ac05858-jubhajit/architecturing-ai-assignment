@@ -1,0 +1,94 @@
+{
+  "employee_id": "EMP-4000",
+  "track": "onboarding",
+  "status": "quarantine",
+  "issues": [
+    {
+      "check": "schema",
+      "severity": "error",
+      "message": "Learning-data consent is false or missing (DPDP purpose limitation)."
+    },
+    {
+      "check": "jd_version_freshness",
+      "severity": "error",
+      "message": "JD missing jd_version"
+    },
+    {
+      "check": "rubric_version_freshness",
+      "severity": "error",
+      "message": "Declared rubric 2022.1 is stale; current is 2025.4."
+    },
+    {
+      "check": "contradictory_capacity",
+      "severity": "error",
+      "message": "Approved leave fully consumes the week but weekly_available_hours still claims high capacity.",
+      "extra": {
+        "hours": 8.0,
+        "leave_impact": 8.0
+      }
+    },
+    {
+      "check": "feedback_conflict",
+      "severity": "error",
+      "message": "Sharp conflict in the same interview cycle (positive vs not-ready language).",
+      "extra": {
+        "positive_cues": [
+          "exceeds expectations",
+          "promotion ready",
+          "outstanding"
+        ],
+        "negative_cues": [
+          "not promotion-ready",
+          "needs significant improvement",
+          "not ready"
+        ]
+      }
+    },
+    {
+      "check": "pii_unmasked",
+      "severity": "error",
+      "message": "Sensitive PII detected (Aadhaar/PAN/phone). Record must be quarantined under DPDP minimisation.",
+      "extra": {
+        "types": [
+          "aadhaar",
+          "pan",
+          "phone"
+        ],
+        "count": 6
+      }
+    }
+  ],
+  "error_count": 6,
+  "warning_count": 0,
+  "pii_hits_masked_on_copy": [
+    {
+      "type": "email",
+      "span": "vikram.rao@example.com"
+    },
+    {
+      "type": "aadhaar",
+      "span": "2345 1234 8901"
+    },
+    {
+      "type": "pan",
+      "span": "ABCDE1234F"
+    },
+    {
+      "type": "phone",
+      "span": "9876543210"
+    },
+    {
+      "type": "aadhaar",
+      "span": "2345 1234 8901"
+    },
+    {
+      "type": "pan",
+      "span": "ABCDE1234F"
+    },
+    {
+      "type": "phone",
+      "span": "9876543210"
+    }
+  ],
+  "gate_version": "qg-v1.1.0"
+}

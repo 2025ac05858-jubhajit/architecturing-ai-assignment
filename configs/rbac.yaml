@@ -1,0 +1,52 @@
+version: "rbac-v1.0.0"
+purpose_limitation: "Learning-plan drafting and evaluation-rubric recommendation only. Not for hiring, firing, promotion decisions, or probation outcomes."
+roles:
+  employee:
+    can_view:
+      - own_plan
+      - own_features_non_sensitive
+      - assigned_modules
+      - evaluation_tasks
+    cannot_view:
+      - interview_raw_notes
+      - promotion_committee_inputs
+      - peer_360_identified
+      - raw_calendar_other_people
+      - aadhaar_pan_phone
+  manager:
+    can_view:
+      - reportees_plans
+      - week1_unsaid_notes
+      - appraisal_summaries
+      - schedule_high_load_flags
+      - evaluation_signoff
+    cannot_view:
+      - promotion_committee_raw
+      - aadhaar_pan
+      - other_org_calendars
+  ld_partner:
+    can_view:
+      - all_plans_deidentified_ok
+      - quality_quarantine
+      - feature_store
+      - catalogue
+      - drift_monitors
+    cannot_view:
+      - raw_aadhaar_pan
+      - full_calendar_freebusy_detail
+  sme_assessor:
+    can_view:
+      - assigned_eval_rubrics
+      - module_tasks
+      - anonymised_skill_gaps
+    cannot_view:
+      - interview_notes
+      - compensation
+      - promotion_committee
+      - leave_reasons
+must_not_do:
+  - auto_approve_promotion
+  - auto_fail_probation
+  - treat_approved_leave_as_low_engagement
+  - use_future_outcomes_in_features
+  - expose_pii_in_plans

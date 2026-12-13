@@ -1,0 +1,8 @@
+{
+  "jd_id": "JD-BE-L2-CORE",
+  "title": "Backend Engineer L2 — Core Banking",
+  "track": "onboarding",
+  "required_skills": ["java", "kafka"],
+  "text": "This JD is missing jd_version and published_ts on purpose to trip the freshness/schema gate.",
+  "source_uri": "data/sample/case4_malformed/jd.json"
+}

@@ -1,0 +1,20 @@
+{
+  "event_type": "schedule_change",
+  "name": "two_week_release_crunch",
+  "description": "Release crunch plus approved leave / PoC deadline pressure. Capacity 6h/week -> 1.5h/week.",
+  "applies_to": ["EMP-1001", "EMP-2047", "EMP-3112"],
+  "effective_from": "2025-12-10",
+  "payload": {
+    "weekly_available_hours": 1.5,
+    "events": [
+      {
+        "event_id": "EVT-CRUNCH-DEC",
+        "type": "release",
+        "start": "2025-12-10",
+        "end": "2025-12-24",
+        "hours_impact": 4.5,
+        "note": "Organisation-wide release crunch. Learning bandwidth reduced to 1.5h/week."
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "employee_id": "EMP-1001",
+  "document_type": "interview_feedback",
+  "event_ts": "2025-11-18T16:30:00+05:30",
+  "jd_id": "JD-BE-L2-PAY",
+  "positives": [
+    "Excellent DSA and problem decomposition",
+    "Clear communication in Hindi and English",
+    "Solid Python fundamentals and REST design",
+    "Asked thoughtful questions about payments reconciliation"
+  ],
+  "areas_of_improvement": [
+    "Limited production debugging and observability",
+    "No Kafka or event-driven experience",
+    "Has not operated distributed tracing in anger"
+  ],
+  "severity_notes": "Gaps are expected for a campus/early-career hire; not a character concern.",
+  "interviewer_ids": ["INT-11", "INT-29"],
+  "recommendation": "hire",
+  "source_uri": "data/sample/case1_onboarding/interview_feedback.json"
+}
