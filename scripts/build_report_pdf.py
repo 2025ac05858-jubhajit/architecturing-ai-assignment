@@ -63,10 +63,24 @@ def build() -> Path:
     usable = pdf.epw
 
     def write_body(text: str, size: int = 10, style: str = "", lh: float = 5.2) -> None:
+        cleaned = _clean(text)
         pdf.set_font("Helvetica", style, size)
-        pdf.multi_cell(usable, lh, _clean(text), new_x="LMARGIN", new_y="NEXT")
+        url_match = re.search(r"https://[^\s]+", cleaned)
+        if url_match:
+            url = url_match.group(0).rstrip(").,")
+            prefix = cleaned[: url_match.start()]
+            if prefix.strip():
+                pdf.multi_cell(usable, lh, prefix.rstrip(), new_x="LMARGIN", new_y="NEXT")
+            pdf.set_text_color(0, 70, 160)
+            pdf.set_font("Helvetica", "U", size)
+            pdf.multi_cell(usable, lh, url, new_x="LMARGIN", new_y="NEXT", link=url)
+            pdf.set_text_color(0, 0, 0)
+            pdf.set_font("Helvetica", style, size)
+            return
+        pdf.multi_cell(usable, lh, cleaned, new_x="LMARGIN", new_y="NEXT")
 
     in_code = False
+    skip_mermaid = False
     table_buf: list[str] = []
 
     def flush_table() -> None:
@@ -81,13 +95,60 @@ def build() -> Path:
         pdf.ln(1.5)
         table_buf = []
 
+    def embed_image(rel: str, caption: str) -> None:
+        candidates = [
+            ROOT / rel,
+            MD_PATH.parent / rel,
+            ROOT / "reports" / rel,
+        ]
+        path = next((p for p in candidates if p.exists()), None)
+        if path is None:
+            write_body(f"[Missing figure: {rel}]", size=9, style="I")
+            return
+        from PIL import Image
+
+        with Image.open(path) as img:
+            iw, ih = img.size
+        aspect = ih / float(iw)
+        width = usable
+        height = width * aspect
+        max_h = pdf.eph * 0.78
+        if height > max_h:
+            height = max_h
+            width = height / aspect
+        if pdf.get_y() + height > pdf.h - pdf.b_margin:
+            pdf.add_page()
+        x = pdf.l_margin + (usable - width) / 2
+        pdf.image(str(path), x=x, w=width, h=height)
+        pdf.ln(1)
+        if caption:
+            write_body(caption, size=8.5, style="I", lh=4.5)
+        pdf.ln(2)
+
     for raw in md.splitlines():
         line = raw.rstrip()
         if line.startswith("```"):
+            lang = line.strip("`").strip().lower()
+            if skip_mermaid:
+                skip_mermaid = False
+                in_code = False
+                continue
+            if lang.startswith("mermaid"):
+                skip_mermaid = True
+                in_code = True
+                continue
             in_code = not in_code
+            continue
+        if skip_mermaid:
             continue
         if in_code:
             write_body(line, size=8, style="", lh=4.0)
+            continue
+        img = re.match(r"!\[([^\]]*)\]\(([^)]+)\)", line)
+        if img:
+            if table_buf:
+                flush_table()
+            embed_image(img.group(2).strip(), img.group(1).strip())
             continue
         if line.startswith("|"):
             table_buf.append(line)

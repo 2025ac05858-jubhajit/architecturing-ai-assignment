@@ -25,7 +25,7 @@ Open the local Streamlit URL. Click **Run pipeline** if you did not already run 
 | `configs/` | Quality gates, feature registry, RBAC, catalogues, prompts |
 | `src/` | Ingestion, quality, features, vector store, plan/schedule engines, orchestration |
 | `app/streamlit_app.py` | Live demo UI |
-| `reports/` | Architecture & pipeline report (Markdown + PDF) |
+| `reports/` | Architecture & pipeline report (Markdown + PDF) and `figures/` diagrams |
 | `DEMO_WALKTHROUGH.md` | Timed script for the ≤5 min video **you record** |
 | `outputs/` | Created at runtime (SQLite, DuckDB, plans, JSONL logs) |
 

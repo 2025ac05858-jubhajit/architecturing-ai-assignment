@@ -5,14 +5,19 @@
 
 | Field | Value |
 |---|---|
-| Student name | *[FILL IN]* |
-| Roll / enrolment ID | *[FILL IN]* |
-| Programme | M.Tech |
-| Submission date | *[FILL IN from announcement]* |
-| Prototype version | pipeline-v1.0.0 |
-| Feature definitions | feat-v1.2.0 |
-| Rule / prompt pack | rules-v1.1.0 |
-| Catalogue / rubrics | catalogue-2025.4 / 2025.4 |
+| Group Number | 86 |
+| Member 1 | Jubhajit Deb, ID 2025ac05858 |
+| Member 2 | Jyoti Maurya, ID 2025ac05813 |
+| Member 3 | Jonishvivington.S, ID 2025ac05196 |
+| Member 4 | Kondepudi Reethu, ID 2025ac05754 |
+| Demo walkthrough video | https://drive.google.com/file/d/1niSnU2cM0e4zO6KJEX-httmtV8M0bvYb/view?usp=drive_link |
+| GitHub repository | https://github.com/2025ac05858-jubhajit/architecturing-ai-assignment |
+
+**Demo video (max 5 minutes):** https://drive.google.com/file/d/1niSnU2cM0e4zO6KJEX-httmtV8M0bvYb/view?usp=drive_link
+
+**GitHub repository:** https://github.com/2025ac05858-jubhajit/architecturing-ai-assignment
+
+Share the Drive video and this GitHub repo with all professors and learning facilitators for the subject.
 
 ---
 
@@ -88,6 +93,58 @@ Skill lift after training is a **post-hoc** business KPI. It uses evaluation sco
 ---
 
 ## 2. Data ingestion & multi-layer storage
+
+### 2.0 End-to-end architecture
+
+Figure 1 is the logical architecture used in the prototype: four source classes land in Bronze, quality gates split Silver from quarantine, and only gate-passed records reach the five serving layers (OLAP, vector/document, feature store, OLTP). Plan generation and timeline recalculation emit **drafts**; personas review and approve. Batch, on-demand, and event-driven modes share the same feature function so a schedule crunch cannot be mistaken for a skill regression.
+
+![Figure 1. Logical system architecture](figures/system_architecture.png)
+
+*Figure 1. Logical architecture of the L&D competency pipeline. AI recommends; humans approve.*
+
+```mermaid
+flowchart TB
+  subgraph sources [MultiSourceInputs]
+    Profiles[EmployeeRoleProfiles]
+    Catalogue[LearningRubricCatalogue]
+    Schedule[ScheduleWorkloadSignals]
+    Adhoc[AdhocDocsKTNotes]
+  end
+  subgraph ingest [IngestionAndGates]
+    Bronze[BronzeRaw]
+    Gates[QualityGates]
+    Quarantine[Quarantine]
+    Silver[SilverCleansed]
+  end
+  subgraph stores [MultiLayerStorage]
+    OLAP[DuckDB_OLAP]
+    Vector[VectorDocumentStore]
+    Feat[FeatureStore]
+    OLTP[SQLite_OLTP_Plans]
+  end
+  subgraph engines [DecisionLayer]
+    Plan[PlanAndRubricEngine]
+    Timeline[ScheduleRecalcEngine]
+    HITL[HumanReviewAndApprove]
+  end
+  sources --> Bronze --> Gates
+  Gates -->|fail| Quarantine
+  Gates -->|pass| Silver
+  Silver --> OLAP
+  Silver --> Vector
+  Silver --> Feat
+  Feat --> Plan --> HITL
+  Timeline --> HITL
+  Schedule --> Timeline
+  Plan --> OLTP
+  Timeline --> OLTP
+```
+
+Figure 2 is the orchestrated DAG. On-demand serving joins at the feature store; work-schedule events join at the schedule listener. A quarantined Case 4 record does not abort Cases 1-3.
+
+![Figure 2. Orchestrated pipeline DAG](figures/pipeline_dag.png)
+
+*Figure 2. Ingest to warehouse DAG with on-demand and event-driven join points.*
 
 ### 2.1 Source map
 
